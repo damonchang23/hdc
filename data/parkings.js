@@ -1,7 +1,7 @@
 // 자동 생성 파일 (python3 -m hparking export). 직접 수정하지 마세요.
 window.PARKINGS_DATA = {
  "source_url": "https://www.hyundaicard.com/cpc/cr/M_CPCCR0201_02.html",
- "checked_at": "2026-12-09T09:04:44+09:00",
+ "checked_at": "2026-12-10T09:04:38+09:00",
  "updated_at": "2026-11-29T20:41:19+09:00",
  "revision": "261120-041 (2026.11.20 ~ 2027.11.19)",
  "count": 39,
